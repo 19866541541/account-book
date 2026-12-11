@@ -2,7 +2,7 @@ name: Build Android APK
 
 on:
   push:
-分支: [ main ]
+branchas: [ main ]
   workflow_dispatch:
 
 jobs:
