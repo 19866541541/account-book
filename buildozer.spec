@@ -2,6 +2,7 @@
 title = 随手记账
 package.name = accountbook
 package.domain = org.example
+version = 1.0
 
 # 只打包应用代码，排除 CI 与构建产物目录
 source.dir = .
