@@ -10,16 +10,14 @@ source.exclude_dirs = .github, bin, .buildozer, __pycache__
 
 requirements = python3, kivy==2.3.0, sqlite3
 
-# 用 buildozer 最稳定的 API 33（可装在安卓16手机上，向下兼容）
 android.api = 33
 android.minapi = 24
+android.build_tools_version = 34.0.0
 android.archs = arm64-v8a
 
-# 应用私有目录存储（数据库），无需联网
 android.permissions =
 android.allow_backup = True
 
-# 竖屏
 orientation = portrait
 
 [buildozer]
